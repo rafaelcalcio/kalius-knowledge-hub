@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Revisão prática de segurança web
+1. Modele ativos, usuários, entradas, fronteiras de confiança e ameaças plausíveis.
+2. Verifique autenticação, autorização por recurso, validação no servidor, sessões e proteção contra CSRF quando aplicável.
+3. Revise consultas parametrizadas, escaping contextual e política de conteúdo para reduzir injeções e XSS.
+4. Inspecione segredos, dependências, cabeçalhos, logs e erros sem vazar dados sensíveis.
+5. Faça testes em ambiente autorizado e isolado; não execute varreduras em terceiros sem permissão.
+6. Priorize falhas por impacto e explorabilidade; registre correção e teste de regressão.
+
+**Referência:** OWASP Cheat Sheet Series. Nenhuma checklist garante ausência de vulnerabilidades.
