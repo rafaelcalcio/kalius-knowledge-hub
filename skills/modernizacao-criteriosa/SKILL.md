@@ -1,6 +1,6 @@
 ---
 name: modernizacao-criteriosa
-description: "Atualizar técnicas antigas sem perder valor nem compatibilidade. Use quando quando uma ferramenta ou skill pode estar desatualizada."
+description: "Atualizar técnicas antigas sem perder valor nem compatibilidade. Use quando uma ferramenta ou skill pode estar desatualizada."
 metadata:
   id: KS-0020
   version: "1.0.0"
