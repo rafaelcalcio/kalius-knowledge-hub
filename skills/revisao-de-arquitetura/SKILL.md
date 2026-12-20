@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Procedimento especializado
+1. Identifique objetivos: desempenho, disponibilidade, custo, segurança e evolução.
+2. Mapeie módulos, dependências, dados e pontos de falha.
+3. Registre decisões e trade-offs em ADRs curtos.
+4. Avalie acoplamento, coesão, contratos e observabilidade.
+5. Prefira mudanças incrementais com testes e rollback, não reescrita sem evidência.
+6. Meça impacto e registre dívida técnica residual.
+
+**Exemplo:** separar persistência da UI quando testes forem prejudicados, sem abstrações supérfluas.
