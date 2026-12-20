@@ -1,6 +1,6 @@
 ---
 name: aprendizado-ativo
-description: "Ensinar com recuperação ativa, prática e revisão espaçada. Use quando quando o objetivo é aprender e reter uma habilidade."
+description: "Ensinar com recuperação ativa, prática e revisão espaçada. Use quando o objetivo é aprender e reter uma habilidade."
 metadata:
   id: KS-0017
   version: "1.0.0"
