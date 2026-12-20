@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Processo de vendas consultivas
+1. Defina perfil de cliente, problema real, sinais de adequação e critérios de exclusão.
+2. Investigue contexto com perguntas abertas, sem simular urgência ou inventar necessidade.
+3. Confirme entendimento do problema e quantifique valor apenas com premissas explícitas.
+4. Apresente solução, limitações, preço e alternativas honestamente.
+5. Registre objeções e próximos passos consentidos; evite spam e pressão indevida.
+6. Acompanhe conversão por etapa, reclamações e retenção; não otimize apenas cliques.
+
+**Exemplo:** comparar propostas pelo custo total e condições, não por promessas de resultados garantidos.
