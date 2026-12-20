@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Procedimento especializado
+1. Confirme mantenedor, URL canônica, licença e release.
+2. Inspecione README, manifestos, scripts, hooks, CI e dependências.
+3. Examine issues, commits e relatos de segurança recentes.
+4. Avalie telemetria, rede, segredos, permissões e cadeia de suprimentos.
+5. Reproduza exemplo mínimo em isolamento, com dados fictícios.
+6. Registre estado encontrado/analisado/testado/aprovado, evidências e alternativas.
+
+**Aceitação:** nenhuma integração obtém acesso real antes de revisão e autorização.
