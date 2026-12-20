@@ -15,6 +15,13 @@ Biblioteca de skills para pessoas e agentes de IA. Cada guia explica **quando us
 
 **Novidades:** [Pesquisa de recursos](skills/descoberta-de-recursos-para-projetos/SKILL.md) · [Engenharia de prompts](skills/engenharia-de-prompts/SKILL.md) · [Seleção de MCPs e plugins](skills/selecao-segura-de-mcps-e-plugins/SKILL.md).
 
+## Guias práticos de ferramentas
+
+- [70 fichas individuais: como avaliar, aprender e usar cada referência](ferramentas/README.md)
+- [MCPs: arquitetura e uso seguro](ferramentas/mcps.md)
+- [Plugins e conectores: quando utilizar](ferramentas/plugins.md)
+- [Pesquisa profissional em GitHub, Google, Reddit e YouTube](ferramentas/metodo-de-pesquisa.md)
+
 ## Por onde começar
 
 - **Quero aprender:** escolha uma [trilha](docs/trilhas.md) e faça um exercício com dados fictícios.
