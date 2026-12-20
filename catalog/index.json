@@ -1201,6 +1201,216 @@
       "avoid": "Verificar vigência, versão e licença; não executar scripts não auditados.",
       "license": "Consultar origem",
       "status": "candidata documental; não instalada nem testada"
+    },
+    {
+      "id": "KR-0038",
+      "title": "VoltAgent Awesome Agent Skills",
+      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "type": "repositório público para estudo",
+      "when": "Skills e curadoria: Curadoria ampla de skills para múltiplos agentes",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0039",
+      "title": "GitHub Spec Kit",
+      "url": "https://github.com/github/spec-kit",
+      "type": "repositório público para estudo",
+      "when": "Planejamento: Desenvolvimento orientado a especificações",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0040",
+      "title": "OpenSpec",
+      "url": "https://github.com/Fission-AI/OpenSpec",
+      "type": "repositório público para estudo",
+      "when": "Planejamento: Planejamento e mudança orientados por especificação",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0041",
+      "title": "GStack",
+      "url": "https://github.com/garrytan/gstack",
+      "type": "repositório público para estudo",
+      "when": "Orquestração: Papéis e fluxos de trabalho de engenharia",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0042",
+      "title": "Agency Agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "type": "repositório público para estudo",
+      "when": "Orquestração: Perfis de agentes especializados",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0043",
+      "title": "Wshobson Agents",
+      "url": "https://github.com/wshobson/agents",
+      "type": "repositório público para estudo",
+      "when": "Orquestração: Coleção de agentes e workflows",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0044",
+      "title": "Marketing Skills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "type": "repositório público para estudo",
+      "when": "Vendas: SEO, copywriting e crescimento",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0045",
+      "title": "PM Skills",
+      "url": "https://github.com/phuryn/pm-skills",
+      "type": "repositório público para estudo",
+      "when": "Produto: Gestão de produto e descoberta",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0046",
+      "title": "Microsoft AI Agents for Beginners",
+      "url": "https://github.com/microsoft/ai-agents-for-beginners",
+      "type": "repositório público para estudo",
+      "when": "Aprendizado: Curso introdutório de agentes",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0047",
+      "title": "System Design Primer",
+      "url": "https://github.com/donnemartin/system-design-primer",
+      "type": "repositório público para estudo",
+      "when": "Engenharia: Arquitetura de sistemas e escalabilidade",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0048",
+      "title": "Awesome LLM Apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "type": "repositório público para estudo",
+      "when": "Aplicativos: Projetos demonstrativos com agentes e RAG",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0049",
+      "title": "MLflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "type": "repositório público para estudo",
+      "when": "Qualidade: Avaliação e observabilidade de sistemas de IA",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0050",
+      "title": "Keploy",
+      "url": "https://github.com/keploy/keploy",
+      "type": "repositório público para estudo",
+      "when": "Qualidade: Testes de API e integração",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0051",
+      "title": "Impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "type": "repositório público para estudo",
+      "when": "Design: Crítica e refinamento de interfaces",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0052",
+      "title": "Taste Skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "type": "repositório público para estudo",
+      "when": "Design: Direção visual e qualidade estética",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0053",
+      "title": "Awesome Agentic Tools",
+      "url": "https://github.com/thinkjones/agentic-tools",
+      "type": "repositório público para estudo",
+      "when": "Curadoria: Diretório pesquisável de ferramentas para agentes",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0054",
+      "title": "Awesome Skills",
+      "url": "https://github.com/ningzimu/awesome-skills",
+      "type": "repositório público para estudo",
+      "when": "Curadoria: Diretório de skills por domínio",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0055",
+      "title": "Skill Seekers",
+      "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+      "type": "repositório público para estudo",
+      "when": "Curadoria: Conversão de documentação em skills",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0056",
+      "title": "Anthropic Claude Quickstarts",
+      "url": "https://github.com/anthropics/claude-quickstarts",
+      "type": "repositório público para estudo",
+      "when": "Aplicativos: Exemplos de aplicativos com agentes",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0057",
+      "title": "Karpathy Autoresearch",
+      "url": "https://github.com/karpathy/autoresearch",
+      "type": "repositório público para estudo",
+      "when": "Pesquisa: Experimentos automatizados de pesquisa",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0058",
+      "title": "Awesome Agent Skills by Necmttn",
+      "url": "https://github.com/Necmttn/jqueryscript-awesome-agent-skills",
+      "type": "repositório público para estudo",
+      "when": "Curadoria: Diretório de skills por workflow",
+      "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
+      "license": "Verificar licença na origem.",
+      "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
     }
   ]
 }
