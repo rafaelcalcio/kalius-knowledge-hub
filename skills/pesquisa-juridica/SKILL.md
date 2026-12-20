@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Procedimento especializado
+1. Defina jurisdição, data do fato e questão jurídica.
+2. Localize legislação oficial e confirme vigência, alterações e revogações.
+3. Diferencie lei, regulamento, jurisprudência vinculante, decisões isoladas e comentários.
+4. Confira competência do órgão, contexto e regime transitório.
+5. Cite dispositivos, fontes e datas com ressalvas de interpretação.
+6. Encaminhe decisões concretas de alto impacto à revisão profissional.
+
+**Exemplo:** a redação atual da lei pode não valer para fatos anteriores.
