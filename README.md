@@ -63,7 +63,7 @@ Use a busca do GitHub para procurar um assunto (ex.: `Godot`, `prompt`, `vendas`
 | **Testado** | Execução real com evidência reproduzível |
 | **Aprovado para produção** | Compatibilidade, segurança e manutenção verificadas no ambiente-alvo |
 
-**Não existe nota 10/10 garantida por quantidade de arquivos.** A [auditoria](docs/auditoria-2026-12-20.md) e o [validador](scripts/validate_catalog.py) documentam controles e limitações. GitHub Actions pode executar validações quando habilitado; publicação de um workflow não prova que ele rodou.
+**[Critérios para atingir 10/10](docs/criterios-de-qualidade.md)** definem evidências, pesos e pendências. **Não existe nota 10/10 garantida por quantidade de arquivos.** A [auditoria](docs/auditoria-2026-12-20.md) e o [validador](scripts/validate_catalog.py) documentam controles e limitações. GitHub Actions pode executar validações quando habilitado; publicação de um workflow não prova que ele rodou.
 
 ## Como contribuir e compartilhar
 
