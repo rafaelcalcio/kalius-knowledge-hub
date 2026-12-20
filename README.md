@@ -1,5 +1,7 @@
 # Kalius Knowledge Hub
 
+**Compartilhe:** https://github.com/rafaelcalcio/kalius-knowledge-hub — biblioteca pública de skills e referências para aprender e orientar agentes de IA.
+
 Biblioteca de skills para pessoas e agentes de IA. Cada guia explica **quando usar, quando não usar, como praticar e como conferir o resultado**. A biblioteca não instala nada sozinha.
 
 ## Navegação ampliada
@@ -7,7 +9,7 @@ Biblioteca de skills para pessoas e agentes de IA. Cada guia explica **quando us
 - [Skills organizadas por área](catalog/areas.md) — planejamento, autoavaliação, aprendizado, agentes, pesquisa, jogos, arte e qualidade.
 - [Repositórios e fontes para aprender](catalog/repositorios.md) — diretório de links externos com limites e procedimento de avaliação.
 - [Roteiro de aprendizado e prompt para IA](docs/roteiro-de-aprendizado.md).
-- [Catálogo completo em JSON](catalog/index.json): 36 skills e 37 referências catalogadas em 20/12/2026.
+- [Catálogo completo em JSON](catalog/index.json): 36 skills e 58 referências catalogadas em 20/12/2026.
 
 **Roteamento inteligente:** [KS-0022 — Roteador de Skills](skills/roteador-de-skills/SKILL.md) define como escolher a skill certa, quando não usar skills e como validar a escolha.
 
