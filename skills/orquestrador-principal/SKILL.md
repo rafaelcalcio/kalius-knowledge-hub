@@ -1,6 +1,6 @@
 ---
 name: orquestrador-principal
-description: "Coordenar auxiliares mantendo uma única fonte de verdade. Use quando quando trabalhos independentes permitem paralelismo seguro."
+description: "Coordenar auxiliares mantendo uma única fonte de verdade. Use quando trabalhos independentes permitem paralelismo seguro."
 metadata:
   id: KS-0016
   version: "1.0.0"
