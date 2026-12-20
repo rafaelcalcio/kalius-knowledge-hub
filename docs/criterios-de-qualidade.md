@@ -29,7 +29,7 @@ A nota 10/10 não pode ser atribuída somente porque os arquivos foram publicado
 
 - [ ] Executar `python scripts/validate_catalog.py` no checkout completo e guardar saída.
 - [ ] Executar `python scripts/validate_links.py` no checkout completo e corrigir links quebrados.
-- [ ] Confirmar execução bem-sucedida do GitHub Actions para o commit final.
+- [ ] Confirmar execução bem-sucedida do GitHub Actions para o commit final (consulta ao GitHub não retornou execução confirmada).
 - [ ] Validar YAML de todas as skills com parser real e a especificação Agent Skills.
 - [ ] Revisar qualidade técnica de cada skill e testar exemplos representativos.
 - [ ] Verificar existência, licença, atividade e documentação de cada uma das 70 referências.
@@ -47,3 +47,12 @@ python scripts/validate_links.py
 Se qualquer comando falhar, não declarar o catálogo validado. Corrigir, repetir e anexar evidência. O status de uma ferramenta só deve mudar de **catalogado** para **testado** após reprodução documentada.
 
 **Estado atual:** melhorias publicadas e parte da consistência verificada por inspeção de metadados via GitHub. A execução integral do CI e a auditoria prática permanecem sem confirmação. Não há base para declarar 10/10 global.
+
+## Evidências da revisão de 20/12/2026
+
+- Verificação remota por API do GitHub: **39 de 39 arquivos SKILL.md** localizados com identificação e frontmatter básico; isso não substitui parser YAML.
+- Verificação remota por API do GitHub: **70 de 70 fichas individuais** localizadas com seus IDs.
+- Índice JSON inspecionado: **39 skills, 70 referências e nenhuma URL duplicada** após correções.
+- 14 skills de domínio receberam procedimentos adicionais específicos; revisão editorial não é prova de funcionamento.
+- A consulta de execuções do GitHub Actions não comprovou execução do workflow. O clone local falhou por indisponibilidade de DNS no ambiente de auditoria, portanto não houve execução integral dos scripts.
+- **Limite importante:** a presença de arquivos e frontmatter não certifica compatibilidade com todos os hosts; as 70 referências ainda requerem validação de licença, manutenção, configuração e testes práticos.
