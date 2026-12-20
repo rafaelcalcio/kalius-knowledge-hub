@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Pipeline de aplicativos móveis
+1. Defina plataforma, versão mínima, requisitos offline, acessibilidade e permissões estritamente necessárias.
+2. Separe UI, estado, domínio e persistência; planeje navegação e estados vazios/erro.
+3. Valide comportamento em perda de rede, retomada, rotação, memória limitada e notificações.
+4. Trate tokens e dados pessoais com armazenamento apropriado e política de exclusão.
+5. Teste em emulador e dispositivo físico representativo; registre versões e diferenças.
+6. Prepare builds reproduzíveis, assinaturas, revisão de permissões e checklist de publicação.
+
+**Aceitação:** fluxos principais funcionam com rede instável e mensagens de erro úteis.
