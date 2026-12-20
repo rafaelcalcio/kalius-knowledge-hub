@@ -21,9 +21,11 @@ check(len(ref_ids) == len(set(ref_ids)), "IDs de referências duplicados")
 check(all(re.fullmatch(r"KS-\d{4}", x or "") for x in ids), "Formato de ID de skill inválido")
 check(all(re.fullmatch(r"KR-\d{4}", x or "") for x in ref_ids), "Formato de ID de referência inválido")
 for s in skills:
-    path = ROOT / s.get("path", "")
-    check(path.is_relative_to(ROOT) and path.is_file(), f"{s.get('id')}: SKILL.md ausente")
-    if not path.is_file():
+    rel = s.get("path", "")
+    path = (ROOT / rel).resolve()
+    inside = path.is_relative_to(ROOT) and rel.endswith("/SKILL.md")
+    check(inside and path.is_file(), f"{s.get('id')}: SKILL.md ausente ou caminho inseguro")
+    if not inside or not path.is_file():
         continue
     text = path.read_text(encoding="utf-8")
     check(text.startswith("---\n") and "\n---\n" in text, f"{path}: frontmatter ausente")
@@ -36,6 +38,12 @@ for s in skills:
         check(bool(s.get(field)), f"{path}: campo {field} ausente")
 for path in (ROOT / "skills").glob("*/SKILL.md"):
     check(path.relative_to(ROOT).as_posix() in {s.get("path") for s in skills}, f"Skill sem catálogo: {path}")
+for ref in refs:
+    check(bool(ref.get("title")) and str(ref.get("url", "")).startswith("https://"), f"{ref.get('id')}: título ou URL HTTPS ausente")
+for field in ("README.md", "AGENTS.md", "docs/primeiros-passos.md", "ferramentas/README.md"):
+    check((ROOT / field).is_file(), f"Arquivo de entrada ausente: {field}")
+for ref in refs:
+    check((ROOT / "ferramentas" / "guias" / (str(ref.get("id", "")).lower() + ".md")).is_file(), f"Guia individual ausente: {ref.get('id')}")
 print(f"Skills: {len(skills)} | Referências: {len(refs)} | Erros: {len(errors)}")
 for e in errors:
     print("ERRO:", e)
