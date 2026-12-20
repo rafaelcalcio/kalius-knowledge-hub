@@ -1,213 +1,41 @@
-# Repositórios e referências para aprender
-
-> **Curadoria inicial (20/12/2026).** Repositórios selecionados por utilidade temática e visibilidade em fontes públicas; popularidade e estrelas não foram verificadas individualmente em tempo real. Não significa auditoria de código, segurança ou licença. Nunca execute instruções remotas sem revisão.
-
-### KR-0001 — [Agent Skills](https://agentskills.io/specification)
-
-**Finalidade:** Estrutura e carregamento seletivo de skills.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não tratar a especificação como instalador ou garantia de suporte.
-
-**Estado:** referência documental; nenhum componente externo instalado. **Licença:** Consulte a licença na origem; catálogo apenas referencia.
-
-### KR-0002 — [DevTrack](https://github.com/rafaelcalcio/devtrack)
-
-**Finalidade:** Estudar a estrutura de um app full-stack e conferir como os testes estão organizados..
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Confira a licença antes de copiar código; um repositório público não implica autorização para redistribuir.
-
-**Estado:** referência documental; nenhum componente externo instalado. **Licença:** Consulte a licença na origem; catálogo apenas referencia.
-
-### KR-0003 — [Documentação do Git](https://git-scm.com/docs)
-
-**Finalidade:** Conferir comandos, opções e efeitos antes de alterar histórico..
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não aplicar exemplos de comandos destrutivos em repositórios reais.
-
-**Estado:** referência documental; nenhum componente externo instalado. **Licença:** Consulte a licença na origem; catálogo apenas referencia.
-
-### KR-0004 — [Documentação do Godot](https://docs.godotengine.org/)
-
-**Finalidade:** Conferir APIs, fluxo de cenas e exportações da versão utilizada..
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não presumir compatibilidade entre versões sem verificar.
-
-**Estado:** referência documental; nenhum componente externo instalado. **Licença:** Consulte a licença na origem; catálogo apenas referencia.
-
-### KR-0005 — [GitHub: licenças de repositório](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
-
-**Finalidade:** Distinguir código visível de código licenciado para reutilização..
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não usar como substituto para análise de ativos específicos.
-
-**Estado:** referência documental; nenhum componente externo instalado. **Licença:** Consulte a licença na origem; catálogo apenas referencia.
-
-### KR-0006 — [Superpowers](https://github.com/obra/superpowers)
-
-**Finalidade:** Metodologia de brainstorming, planejamento, TDD e revisão.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0007 — [Anthropic Skills](https://github.com/anthropics/skills)
-
-**Finalidade:** Exemplos e padrões de Agent Skills.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0008 — [OpenAI Codex Skills](https://developers.openai.com/codex/skills)
-
-**Finalidade:** Documentação de skills no Codex.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0009 — [Matt Pocock Skills](https://github.com/mattpocock/skills)
-
-**Finalidade:** Skills de engenharia modulares.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0010 — [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-
-**Finalidade:** Referências de UI e design.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0011 — [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills)
-
-**Finalidade:** Engenharia, performance e revisão.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0012 — [Trail of Bits Skills](https://github.com/trailofbits/skills)
-
-**Finalidade:** Segurança e revisão especializada.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0013 — [Promptfoo](https://github.com/promptfoo/promptfoo)
-
-**Finalidade:** Avaliação e regressão de prompts.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0014 — [LangGraph](https://github.com/langchain-ai/langgraph)
-
-**Finalidade:** Orquestração com estados.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0015 — [DSPy](https://github.com/stanfordnlp/dspy)
-
-**Finalidade:** Otimização e avaliação de programas LM.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0016 — [GitHub Awesome Copilot](https://github.com/github/awesome-copilot)
-
-**Finalidade:** Exemplos de instruções e skills.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0017 — [Agent Skills specification](https://agentskills.io/specification)
-
-**Finalidade:** Especificação aberta.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0018 — [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)
-
-**Finalidade:** Análise de segurança de skills.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0019 — [K-Dense Scientific Skills](https://github.com/K-Dense-AI/scientific-agent-skills)
-
-**Finalidade:** Pesquisa e ciência.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0020 — [Awesome Agent Skills](https://github.com/alfarius42/awesome-agent-skills)
-
-**Finalidade:** Diretório comunitário, não auditado.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
-
-### KR-0021 — [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills)
-
-**Finalidade:** Boas práticas de frontend e web.
-
-**Como aprender:** leia README e documentação oficial, identifique pré-requisitos e versões, reproduza um exemplo sintético em ambiente isolado, registre falhas e compare com alternativas.
-
-**Quando evitar:** Não instalar sem revisão de licença, segurança e compatibilidade.
-
-**Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+# Repositórios, documentação e recursos de aprendizado
+
+**Estado em 20/12/2026:** seleção inicial por pertinência; não há auditoria individual de estrelas, segurança, licença ou manutenção de todos os links. Consulte a fonte antes de usar. TikTok não foi acessível na pesquisa desta etapa.
+
+- **KR-0001** [Agent Skills](https://agentskills.io/specification) — Estrutura e carregamento seletivo de skills. **Estado:** referência documental; nenhum componente externo instalado. **Licença:** Consulte a licença na origem; catálogo apenas referencia.
+- **KR-0002** [DevTrack](https://github.com/rafaelcalcio/devtrack) — Estudar a estrutura de um app full-stack e conferir como os testes estão organizados.. **Estado:** referência documental; nenhum componente externo instalado. **Licença:** Consulte a licença na origem; catálogo apenas referencia.
+- **KR-0003** [Documentação do Git](https://git-scm.com/docs) — Conferir comandos, opções e efeitos antes de alterar histórico.. **Estado:** referência documental; nenhum componente externo instalado. **Licença:** Consulte a licença na origem; catálogo apenas referencia.
+- **KR-0004** [Documentação do Godot](https://docs.godotengine.org/) — Conferir APIs, fluxo de cenas e exportações da versão utilizada.. **Estado:** referência documental; nenhum componente externo instalado. **Licença:** Consulte a licença na origem; catálogo apenas referencia.
+- **KR-0005** [GitHub: licenças de repositório](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) — Distinguir código visível de código licenciado para reutilização.. **Estado:** referência documental; nenhum componente externo instalado. **Licença:** Consulte a licença na origem; catálogo apenas referencia.
+- **KR-0006** [Superpowers](https://github.com/obra/superpowers) — Metodologia de brainstorming, planejamento, TDD e revisão. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0007** [Anthropic Skills](https://github.com/anthropics/skills) — Exemplos e padrões de Agent Skills. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0008** [OpenAI Codex Skills](https://developers.openai.com/codex/skills) — Documentação de skills no Codex. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0009** [Matt Pocock Skills](https://github.com/mattpocock/skills) — Skills de engenharia modulares. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0010** [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — Referências de UI e design. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0011** [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills) — Engenharia, performance e revisão. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0012** [Trail of Bits Skills](https://github.com/trailofbits/skills) — Segurança e revisão especializada. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0013** [Promptfoo](https://github.com/promptfoo/promptfoo) — Avaliação e regressão de prompts. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0014** [LangGraph](https://github.com/langchain-ai/langgraph) — Orquestração com estados. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0015** [DSPy](https://github.com/stanfordnlp/dspy) — Otimização e avaliação de programas LM. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0016** [GitHub Awesome Copilot](https://github.com/github/awesome-copilot) — Exemplos de instruções e skills. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0017** [Agent Skills specification](https://agentskills.io/specification) — Especificação aberta. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0018** [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) — Análise de segurança de skills. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0019** [K-Dense Scientific Skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Pesquisa e ciência. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0020** [Awesome Agent Skills](https://github.com/alfarius42/awesome-agent-skills) — Diretório comunitário, não auditado. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0021** [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) — Boas práticas de frontend e web. **Estado:** referência candidata; não instalada; sem teste local. **Licença:** Verificar licença e arquivos na origem antes de reutilizar.
+- **KR-0022** [Godot demo projects](https://github.com/godotengine/godot-demo-projects) — Jogos. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0023** [Godot docs](https://docs.godotengine.org/) — Jogos. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0024** [Ink](https://github.com/inkle/ink) — Livros e narrativa interativa. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0025** [Twine](https://twinery.org/) — Narrativa interativa. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0026** [MDN](https://developer.mozilla.org/) — Sites. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0027** [web.dev](https://web.dev/) — Sites. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0028** [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) — Segurança. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0029** [OWASP MASVS](https://mas.owasp.org/) — Aplicativos. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0030** [Flutter samples](https://github.com/flutter/samples) — Aplicativos. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0031** [Expo examples](https://github.com/expo/examples) — Aplicativos. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0032** [Google Search Central](https://developers.google.com/search/docs) — Marketing e SEO. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0033** [Google Analytics developer docs](https://developers.google.com/analytics) — Vendas e métricas. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0034** [Planalto Legislação](https://www.planalto.gov.br/ccivil_03/) — Legislação federal brasileira. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0035** [LexML Brasil](https://www.lexml.gov.br/) — Pesquisa legislativa. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0036** [ANPD](https://www.gov.br/anpd/pt-br) — Proteção de dados. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
+- **KR-0037** [W3C WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — Acessibilidade. **Estado:** candidata documental; não instalada nem testada. **Licença:** Consultar origem
