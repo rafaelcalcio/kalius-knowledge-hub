@@ -292,6 +292,198 @@
       "compatibility": "Leitura Markdown; integração automática deve ser conferida no cliente.",
       "license": "Exemplos originais; referências externas seguem as licenças na origem.",
       "conflicts": "Resolva divergências por escopo e evidência antes de executar."
+    },
+    {
+      "id": "KS-0014",
+      "slug": "autoavaliacao-criteriosa",
+      "area": "Qualidade",
+      "version": "1.0.0",
+      "description": "Avaliar a própria entrega sem inflar notas",
+      "path": "skills/autoavaliacao-criteriosa/SKILL.md",
+      "when": "Quando a tarefa requer qualidade mensurável, revisão e correção.",
+      "avoid": "Quando não há entrega verificável.",
+      "requirements": "Objetivo, restrições, contexto e evidências acessíveis.",
+      "example": "Uma resposta com três afirmações: conferir fontes, corrigir duas e declarar a terceira como incerta.",
+      "common_error": "Relatar nota sem critérios ou inventar teste.",
+      "fix": "Corrigir a causa com a menor alteração verificável.",
+      "validation": "Tabela de critérios, falhas e evidências antes/depois.",
+      "references": [
+        "KR-0006",
+        "KR-0007"
+      ],
+      "verification": "guia original; não testado no Codex local",
+      "reviewed_at": "2026-12-20",
+      "compatibility": "Markdown; suporte automático depende do cliente.",
+      "license": "Texto original; links externos não concedem licença.",
+      "conflicts": "Priorize instruções do projeto, segurança e permissões; nunca mescle etapas incompatíveis."
+    },
+    {
+      "id": "KS-0015",
+      "slug": "planejamento-antes-da-execucao",
+      "area": "Planejamento",
+      "version": "1.0.0",
+      "description": "Planejar objetivos, dependências, riscos e testes antes de agir",
+      "path": "skills/planejamento-antes-da-execucao/SKILL.md",
+      "when": "Em tarefas complexas, irreversíveis ou com várias etapas.",
+      "avoid": "Em respostas simples sem dependências.",
+      "requirements": "Objetivo, restrições, contexto e evidências acessíveis.",
+      "example": "Planejar uma migração de dados fictícia com backup, rollback e verificação.",
+      "common_error": "Confundir plano com execução concluída.",
+      "fix": "Corrigir a causa com a menor alteração verificável.",
+      "validation": "Cada etapa tem dono, pré-condição, risco, saída e teste.",
+      "references": [
+        "KR-0006",
+        "KR-0007"
+      ],
+      "verification": "guia original; não testado no Codex local",
+      "reviewed_at": "2026-12-20",
+      "compatibility": "Markdown; suporte automático depende do cliente.",
+      "license": "Texto original; links externos não concedem licença.",
+      "conflicts": "Priorize instruções do projeto, segurança e permissões; nunca mescle etapas incompatíveis."
+    },
+    {
+      "id": "KS-0016",
+      "slug": "orquestrador-principal",
+      "area": "Agentes",
+      "version": "1.0.0",
+      "description": "Coordenar auxiliares mantendo uma única fonte de verdade",
+      "path": "skills/orquestrador-principal/SKILL.md",
+      "when": "Quando trabalhos independentes permitem paralelismo seguro.",
+      "avoid": "Quando a revisão custa mais que a delegação.",
+      "requirements": "Objetivo, restrições, contexto e evidências acessíveis.",
+      "example": "Dois agentes revisam arquivos distintos; o principal resolve conflitos e executa testes.",
+      "common_error": "Delegar a mesma escrita simultaneamente.",
+      "fix": "Corrigir a causa com a menor alteração verificável.",
+      "validation": "Nenhuma alteração sem responsável e verificação.",
+      "references": [
+        "KR-0006",
+        "KR-0007"
+      ],
+      "verification": "guia original; não testado no Codex local",
+      "reviewed_at": "2026-12-20",
+      "compatibility": "Markdown; suporte automático depende do cliente.",
+      "license": "Texto original; links externos não concedem licença.",
+      "conflicts": "Priorize instruções do projeto, segurança e permissões; nunca mescle etapas incompatíveis."
+    },
+    {
+      "id": "KS-0017",
+      "slug": "aprendizado-ativo",
+      "area": "Aprendizado",
+      "version": "1.0.0",
+      "description": "Ensinar com recuperação ativa, prática e revisão espaçada",
+      "path": "skills/aprendizado-ativo/SKILL.md",
+      "when": "Quando o objetivo é aprender e reter uma habilidade.",
+      "avoid": "Quando o pedido é apenas executar sem ensino.",
+      "requirements": "Objetivo, restrições, contexto e evidências acessíveis.",
+      "example": "Aprender laços Python: explicar, prever saída, escrever código e corrigir.",
+      "common_error": "Confundir leitura passiva com domínio.",
+      "fix": "Corrigir a causa com a menor alteração verificável.",
+      "validation": "Aluno resolve questão inédita sem consultar solução.",
+      "references": [
+        "KR-0006",
+        "KR-0007"
+      ],
+      "verification": "guia original; não testado no Codex local",
+      "reviewed_at": "2026-12-20",
+      "compatibility": "Markdown; suporte automático depende do cliente.",
+      "license": "Texto original; links externos não concedem licença.",
+      "conflicts": "Priorize instruções do projeto, segurança e permissões; nunca mescle etapas incompatíveis."
+    },
+    {
+      "id": "KS-0018",
+      "slug": "depuracao-sistematica",
+      "area": "Engenharia",
+      "version": "1.0.0",
+      "description": "Investigar causa raiz antes de alterar código",
+      "path": "skills/depuracao-sistematica/SKILL.md",
+      "when": "Quando há bug reproduzível ou regressão.",
+      "avoid": "Quando não há falha observada.",
+      "requirements": "Objetivo, restrições, contexto e evidências acessíveis.",
+      "example": "Botão não responde: conferir foco, evento e estado antes de refatorar UI.",
+      "common_error": "Modificar vários subsistemas ao mesmo tempo.",
+      "fix": "Corrigir a causa com a menor alteração verificável.",
+      "validation": "Teste falha antes e passa depois, sem regressões.",
+      "references": [
+        "KR-0006",
+        "KR-0007"
+      ],
+      "verification": "guia original; não testado no Codex local",
+      "reviewed_at": "2026-12-20",
+      "compatibility": "Markdown; suporte automático depende do cliente.",
+      "license": "Texto original; links externos não concedem licença.",
+      "conflicts": "Priorize instruções do projeto, segurança e permissões; nunca mescle etapas incompatíveis."
+    },
+    {
+      "id": "KS-0019",
+      "slug": "testes-orientados-a-evidencias",
+      "area": "Qualidade",
+      "version": "1.0.0",
+      "description": "Projetar testes que diferenciem execução, resultado e qualidade",
+      "path": "skills/testes-orientados-a-evidencias/SKILL.md",
+      "when": "Quando a entrega precisa de comprovação.",
+      "avoid": "Quando um teste é inviável e a limitação deve ser declarada.",
+      "requirements": "Objetivo, restrições, contexto e evidências acessíveis.",
+      "example": "Validar índice JSON e conferir navegação manual de documentação.",
+      "common_error": "Declarar sucesso apenas porque o comando terminou.",
+      "fix": "Corrigir a causa com a menor alteração verificável.",
+      "validation": "Relatório reproduzível com resultado observado e esperado.",
+      "references": [
+        "KR-0006",
+        "KR-0007"
+      ],
+      "verification": "guia original; não testado no Codex local",
+      "reviewed_at": "2026-12-20",
+      "compatibility": "Markdown; suporte automático depende do cliente.",
+      "license": "Texto original; links externos não concedem licença.",
+      "conflicts": "Priorize instruções do projeto, segurança e permissões; nunca mescle etapas incompatíveis."
+    },
+    {
+      "id": "KS-0020",
+      "slug": "modernizacao-criteriosa",
+      "area": "Manutenção",
+      "version": "1.0.0",
+      "description": "Atualizar técnicas antigas sem perder valor nem compatibilidade",
+      "path": "skills/modernizacao-criteriosa/SKILL.md",
+      "when": "Quando uma ferramenta ou skill pode estar desatualizada.",
+      "avoid": "Quando não há evidência de obsolescência.",
+      "requirements": "Objetivo, restrições, contexto e evidências acessíveis.",
+      "example": "Converter instruções antigas de API em procedimento agnóstico à versão com checagem oficial.",
+      "common_error": "Trocar tecnologia apenas por novidade.",
+      "fix": "Corrigir a causa com a menor alteração verificável.",
+      "validation": "Comparação antes/depois e teste de equivalência.",
+      "references": [
+        "KR-0006",
+        "KR-0007"
+      ],
+      "verification": "guia original; não testado no Codex local",
+      "reviewed_at": "2026-12-20",
+      "compatibility": "Markdown; suporte automático depende do cliente.",
+      "license": "Texto original; links externos não concedem licença.",
+      "conflicts": "Priorize instruções do projeto, segurança e permissões; nunca mescle etapas incompatíveis."
+    },
+    {
+      "id": "KS-0021",
+      "slug": "busca-e-selecao-de-skills",
+      "area": "Curadoria",
+      "version": "1.0.0",
+      "description": "Pesquisar e selecionar skills de forma verificável e econômica",
+      "path": "skills/busca-e-selecao-de-skills/SKILL.md",
+      "when": "Quando o agente precisa encontrar uma capacidade externa.",
+      "avoid": "Quando uma skill local comprovada já resolve.",
+      "requirements": "Objetivo, restrições, contexto e evidências acessíveis.",
+      "example": "Comparar duas skills de revisão de código e justificar escolha por risco.",
+      "common_error": "Usar estrelas como prova de segurança ou qualidade.",
+      "fix": "Corrigir a causa com a menor alteração verificável.",
+      "validation": "Escolha documentada com alternativa e limitações.",
+      "references": [
+        "KR-0006",
+        "KR-0007"
+      ],
+      "verification": "guia original; não testado no Codex local",
+      "reviewed_at": "2026-12-20",
+      "compatibility": "Markdown; suporte automático depende do cliente.",
+      "license": "Texto original; links externos não concedem licença.",
+      "conflicts": "Priorize instruções do projeto, segurança e permissões; nunca mescle etapas incompatíveis."
     }
   ],
   "references": [
@@ -344,6 +536,166 @@
       "avoid": "Não usar como substituto para análise de ativos específicos.",
       "license": "Consulte a licença na origem; catálogo apenas referencia.",
       "status": "referência documental; nenhum componente externo instalado"
+    },
+    {
+      "id": "KR-0006",
+      "title": "Superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "type": "repositório ou documentação externa",
+      "when": "Metodologia de brainstorming, planejamento, TDD e revisão",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0007",
+      "title": "Anthropic Skills",
+      "url": "https://github.com/anthropics/skills",
+      "type": "repositório ou documentação externa",
+      "when": "Exemplos e padrões de Agent Skills",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0008",
+      "title": "OpenAI Codex Skills",
+      "url": "https://developers.openai.com/codex/skills",
+      "type": "repositório ou documentação externa",
+      "when": "Documentação de skills no Codex",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0009",
+      "title": "Matt Pocock Skills",
+      "url": "https://github.com/mattpocock/skills",
+      "type": "repositório ou documentação externa",
+      "when": "Skills de engenharia modulares",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0010",
+      "title": "UI UX Pro Max",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "type": "repositório ou documentação externa",
+      "when": "Referências de UI e design",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0011",
+      "title": "Addy Osmani Agent Skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "type": "repositório ou documentação externa",
+      "when": "Engenharia, performance e revisão",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0012",
+      "title": "Trail of Bits Skills",
+      "url": "https://github.com/trailofbits/skills",
+      "type": "repositório ou documentação externa",
+      "when": "Segurança e revisão especializada",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0013",
+      "title": "Promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "type": "repositório ou documentação externa",
+      "when": "Avaliação e regressão de prompts",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0014",
+      "title": "LangGraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "type": "repositório ou documentação externa",
+      "when": "Orquestração com estados",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0015",
+      "title": "DSPy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "type": "repositório ou documentação externa",
+      "when": "Otimização e avaliação de programas LM",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0016",
+      "title": "GitHub Awesome Copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "type": "repositório ou documentação externa",
+      "when": "Exemplos de instruções e skills",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0017",
+      "title": "Agent Skills specification",
+      "url": "https://agentskills.io/specification",
+      "type": "repositório ou documentação externa",
+      "when": "Especificação aberta",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0018",
+      "title": "NVIDIA SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "type": "repositório ou documentação externa",
+      "when": "Análise de segurança de skills",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0019",
+      "title": "K-Dense Scientific Skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "type": "repositório ou documentação externa",
+      "when": "Pesquisa e ciência",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0020",
+      "title": "Awesome Agent Skills",
+      "url": "https://github.com/alfarius42/awesome-agent-skills",
+      "type": "repositório ou documentação externa",
+      "when": "Diretório comunitário, não auditado",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
+    },
+    {
+      "id": "KR-0021",
+      "title": "Vercel Agent Skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "type": "repositório ou documentação externa",
+      "when": "Boas práticas de frontend e web",
+      "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
+      "license": "Verificar licença e arquivos na origem antes de reutilizar.",
+      "status": "referência candidata; não instalada; sem teste local"
     }
   ]
 }
