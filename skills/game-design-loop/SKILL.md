@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Fluxo especializado de design de jogos
+1. Descreva fantasia do jogador, ações repetidas, feedback, progressão e condição de falha em um diagrama de loop de 30 segundos.
+2. Escreva três hipóteses testáveis: clareza do objetivo, variedade de escolhas e equilíbrio de dificuldade.
+3. Prototipe a mecânica isolada com arte temporária; não produza assets finais antes de validar diversão.
+4. Defina métricas de sessão: duração, taxa de morte, opções usadas, repetição de padrões e desistências.
+5. Faça playtest com instruções mínimas; observe comportamento, não apenas opiniões.
+6. Ajuste uma variável por rodada; compare antes/depois e registre regressões.
+
+**Exemplo:** habilidade de recarga de 8 s: teste 6/8/10 s, registre frequência de uso e frustração; escolha com base no objetivo do combate, não na média isolada.
