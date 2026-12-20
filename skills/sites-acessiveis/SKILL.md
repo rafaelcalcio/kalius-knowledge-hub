@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Fluxo de acessibilidade web
+1. Identifique usuários, tarefas essenciais, dispositivos e tecnologias assistivas relevantes.
+2. Estruture HTML semântico, hierarquia de títulos, rótulos e navegação por teclado.
+3. Garanta foco visível, mensagens de erro associadas aos campos e estados compreensíveis sem cor.
+4. Verifique contraste, zoom/reflow, redução de movimento e nomes acessíveis de controles.
+5. Teste teclado completo e leitor de tela em fluxos críticos; auditoria automática não substitui teste manual.
+6. Consulte WCAG aplicável, documente critérios atendidos, exceções e correções.
+
+**Aceitação:** completar a tarefa principal sem mouse e sem perder contexto de foco.
