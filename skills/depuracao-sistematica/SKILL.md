@@ -1,6 +1,6 @@
 ---
 name: depuracao-sistematica
-description: "Investigar causa raiz antes de alterar código. Use quando quando há bug reproduzível ou regressão."
+description: "Investigar causa raiz antes de alterar código. Use quando há bug reproduzível ou regressão."
 metadata:
   id: KS-0018
   version: "1.0.0"
