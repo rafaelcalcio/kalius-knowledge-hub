@@ -1067,7 +1067,7 @@
     {
       "id": "KR-0017",
       "title": "Agent Skills specification",
-      "url": "https://agentskills.io/specification",
+      "url": "https://github.com/agentskills/agentskills",
       "type": "repositório ou documentação externa",
       "when": "Especificação aberta",
       "avoid": "Não instalar sem revisão de licença, segurança e compatibilidade.",
@@ -1127,7 +1127,7 @@
     {
       "id": "KR-0023",
       "title": "Godot docs",
-      "url": "https://docs.godotengine.org/",
+      "url": "https://docs.godotengine.org/en/stable/",
       "type": "fonte pública para estudo",
       "when": "Jogos",
       "avoid": "Verificar vigência, versão e licença; não executar scripts não auditados.",
