@@ -1,6 +1,6 @@
 ---
 name: testes-orientados-a-evidencias
-description: "Projetar testes que diferenciem execução, resultado e qualidade. Use quando quando a entrega precisa de comprovação."
+description: "Projetar testes que diferenciem execução, resultado e qualidade. Use quando a entrega precisa de comprovação."
 metadata:
   id: KS-0019
   version: "1.0.0"
