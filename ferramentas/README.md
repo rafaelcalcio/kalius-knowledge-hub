@@ -10,6 +10,14 @@
 5. Execute uma prova de conceito isolada com dados fictícios e permissão mínima.
 6. Compare o resultado observado com o esperado, documente falhas e desinstalação.
 
+## Guias aprofundados
+
+- [MCPs: funcionamento, seleção, segurança e testes](mcps.md)
+- [Plugins e conectores: quando usar e como operar](plugins.md)
+- [Pesquisa em GitHub, Google, Reddit e YouTube](metodo-de-pesquisa.md)
+- [Roteador de skills](../skills/roteador-de-skills/SKILL.md)
+- [Engenharia de prompts](../skills/engenharia-de-prompts/SKILL.md)
+
 ## Guias individuais
 
 ### apps-web
