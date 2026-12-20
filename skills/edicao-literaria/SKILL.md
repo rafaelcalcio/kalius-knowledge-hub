@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Revisão editorial por passes
+1. Leia a cena sem editar e resuma o que muda para personagens e leitor.
+2. Passe de causalidade: motivos, consequências, tempo, espaço e informações disponíveis.
+3. Passe de personagens: voz, intenções, subtexto e coerência com decisões anteriores.
+4. Passe de prosa: redundância, ritmo, verbos vagos, repetição de informação e títulos artificiais.
+5. Passe de continuidade: compare nomes, datas, poderes, objetos e pistas com a bíblia.
+6. Faça leitura final integral e registre alterações e problemas ainda não resolvidos.
+
+**Teste:** destaque cada fala que apenas informa algo que ambos interlocutores já sabem; reescreva ou elimine.
