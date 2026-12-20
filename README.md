@@ -18,7 +18,7 @@ Biblioteca de skills para pessoas e agentes de IA. Cada guia explica **quando us
 | Há prosa longa a revisar ou uma cena com revelação e consequência. | [KS-0005](skills/revisao-narrativa/SKILL.md) |
 | Etapas independentes têm critérios verificáveis e a delegação pode economizar trabalho. | [KS-0006](skills/orquestracao-de-agentes/SKILL.md) |
 
-**Teste rápido:** peça ao mentor: “Quero publicar um guia técnico sem levar os arquivos do projeto. Me ensine a verificar o que pode ser publicado, usando só um exemplo fictício.” A resposta deve recomendar KS-0003, explicar a diferença entre referência e cópia e propor uma etapa de verificação concreta.
+**Validação do catálogo:** execute `python scripts/validate_catalog.py` (Python 3.10+). O workflow em [.github/workflows/validate.yml](.github/workflows/validate.yml) também verifica mudanças quando o GitHub Actions estiver habilitado. Veja [instalação e teste no Codex](docs/instalacao-codex.md) e [auditoria documental](docs/auditoria-2026-12-20.md).\n\n**Teste rápido:** peça ao mentor: “Quero publicar um guia técnico sem levar os arquivos do projeto. Me ensine a verificar o que pode ser publicado, usando só um exemplo fictício.” A resposta deve recomendar KS-0003, explicar a diferença entre referência e cópia e propor uma etapa de verificação concreta.
 
 ## Escopo público
 
