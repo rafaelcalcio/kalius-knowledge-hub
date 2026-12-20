@@ -829,6 +829,78 @@
       "compatibility": "Markdown; uso automático depende do cliente.",
       "license": "Guia original; fontes externas mantêm licenças próprias.",
       "conflicts": "Respeitar segurança, instruções superiores, contexto do projeto e permissão."
+    },
+    {
+      "id": "KS-0037",
+      "slug": "descoberta-de-recursos-para-projetos",
+      "area": "Pesquisa",
+      "version": "1.0.0",
+      "description": "Pesquisar skills, MCPs, plugins, prompts, bibliotecas e repositórios para qualquer projeto.",
+      "path": "skills/descoberta-de-recursos-para-projetos/SKILL.md",
+      "when": "Quando o projeto requer capacidades, referências ou automações que ainda não foram identificadas.",
+      "avoid": "Quando recursos já disponíveis resolvem com segurança e menor custo.",
+      "requirements": "Objetivo, ambiente, orçamento, permissões e critérios de aceitação.",
+      "example": "Avaliar um caso fictício e documentar uma escolha com alternativa.",
+      "common_error": "Confundir popularidade com qualidade ou prompt com capacidade real.",
+      "fix": "Verificar fonte primária, testar com dados sintéticos e registrar limitações.",
+      "validation": "Escolha reproduzível com evidências e teste mínimo.",
+      "references": [
+        "KR-0008",
+        "KR-0017"
+      ],
+      "verification": "documentação criada; integração e execução não testadas",
+      "reviewed_at": "2026-12-20",
+      "compatibility": "Markdown; instalação depende de host e versão.",
+      "license": "Texto original; integrações externas com licenças próprias.",
+      "conflicts": "Não ampliar permissões, instalar ou executar código de terceiros automaticamente."
+    },
+    {
+      "id": "KS-0038",
+      "slug": "engenharia-de-prompts",
+      "area": "Aprendizado",
+      "version": "1.0.0",
+      "description": "Escrever, revisar e testar prompts para perguntas, ordens, pesquisa, criação e agentes.",
+      "path": "skills/engenharia-de-prompts/SKILL.md",
+      "when": "Quando instruções vagas geram ambiguidade, erros ou saídas inconsistentes.",
+      "avoid": "Quando recursos já disponíveis resolvem com segurança e menor custo.",
+      "requirements": "Objetivo, ambiente, orçamento, permissões e critérios de aceitação.",
+      "example": "Avaliar um caso fictício e documentar uma escolha com alternativa.",
+      "common_error": "Confundir popularidade com qualidade ou prompt com capacidade real.",
+      "fix": "Verificar fonte primária, testar com dados sintéticos e registrar limitações.",
+      "validation": "Escolha reproduzível com evidências e teste mínimo.",
+      "references": [
+        "KR-0008",
+        "KR-0017"
+      ],
+      "verification": "documentação criada; integração e execução não testadas",
+      "reviewed_at": "2026-12-20",
+      "compatibility": "Markdown; instalação depende de host e versão.",
+      "license": "Texto original; integrações externas com licenças próprias.",
+      "conflicts": "Não ampliar permissões, instalar ou executar código de terceiros automaticamente."
+    },
+    {
+      "id": "KS-0039",
+      "slug": "selecao-segura-de-mcps-e-plugins",
+      "area": "Curadoria",
+      "version": "1.0.0",
+      "description": "Escolher MCPs e plugins por necessidade, custo, permissões, segurança e manutenção.",
+      "path": "skills/selecao-segura-de-mcps-e-plugins/SKILL.md",
+      "when": "Quando o agente precisa de dados ou ações externas e integração é justificada.",
+      "avoid": "Quando recursos já disponíveis resolvem com segurança e menor custo.",
+      "requirements": "Objetivo, ambiente, orçamento, permissões e critérios de aceitação.",
+      "example": "Avaliar um caso fictício e documentar uma escolha com alternativa.",
+      "common_error": "Confundir popularidade com qualidade ou prompt com capacidade real.",
+      "fix": "Verificar fonte primária, testar com dados sintéticos e registrar limitações.",
+      "validation": "Escolha reproduzível com evidências e teste mínimo.",
+      "references": [
+        "KR-0008",
+        "KR-0017"
+      ],
+      "verification": "documentação criada; integração e execução não testadas",
+      "reviewed_at": "2026-12-20",
+      "compatibility": "Markdown; instalação depende de host e versão.",
+      "license": "Texto original; integrações externas com licenças próprias.",
+      "conflicts": "Não ampliar permissões, instalar ou executar código de terceiros automaticamente."
     }
   ],
   "references": [
@@ -1411,6 +1483,126 @@
       "avoid": "Não instalar por popularidade; revisar licença, código, scripts, permissões e manutenção.",
       "license": "Verificar licença na origem.",
       "status": "link catalogado; não instalado; revisão de segurança e compatibilidade pendente"
+    },
+    {
+      "id": "KR-0059",
+      "title": "MCP Registry",
+      "url": "https://registry.modelcontextprotocol.io/",
+      "type": "MCP, plugin ou documentação para pesquisa",
+      "when": "Diretório oficial de metadados de servidores MCP",
+      "avoid": "Avaliar autenticidade, licença, manutenção, permissões, custo e compatibilidade antes de instalar.",
+      "license": "Verificar na fonte oficial.",
+      "status": "referência documental; não instalada nem testada"
+    },
+    {
+      "id": "KR-0060",
+      "title": "MCP Reference Servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "type": "MCP, plugin ou documentação para pesquisa",
+      "when": "Servidores de exemplo; não necessariamente adequados para produção",
+      "avoid": "Avaliar autenticidade, licença, manutenção, permissões, custo e compatibilidade antes de instalar.",
+      "license": "Verificar na fonte oficial.",
+      "status": "referência documental; não instalada nem testada"
+    },
+    {
+      "id": "KR-0061",
+      "title": "MCP Documentation",
+      "url": "https://modelcontextprotocol.io/",
+      "type": "MCP, plugin ou documentação para pesquisa",
+      "when": "Especificação, arquitetura e segurança MCP",
+      "avoid": "Avaliar autenticidade, licença, manutenção, permissões, custo e compatibilidade antes de instalar.",
+      "license": "Verificar na fonte oficial.",
+      "status": "referência documental; não instalada nem testada"
+    },
+    {
+      "id": "KR-0062",
+      "title": "Awesome MCP Servers",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "type": "MCP, plugin ou documentação para pesquisa",
+      "when": "Curadoria comunitária de MCPs",
+      "avoid": "Avaliar autenticidade, licença, manutenção, permissões, custo e compatibilidade antes de instalar.",
+      "license": "Verificar na fonte oficial.",
+      "status": "referência documental; não instalada nem testada"
+    },
+    {
+      "id": "KR-0063",
+      "title": "GitHub MCP Server",
+      "url": "https://github.com/github/github-mcp-server",
+      "type": "MCP, plugin ou documentação para pesquisa",
+      "when": "Acesso controlado a GitHub",
+      "avoid": "Avaliar autenticidade, licença, manutenção, permissões, custo e compatibilidade antes de instalar.",
+      "license": "Verificar na fonte oficial.",
+      "status": "referência documental; não instalada nem testada"
+    },
+    {
+      "id": "KR-0064",
+      "title": "Playwright MCP",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "type": "MCP, plugin ou documentação para pesquisa",
+      "when": "Automação e inspeção de navegador",
+      "avoid": "Avaliar autenticidade, licença, manutenção, permissões, custo e compatibilidade antes de instalar.",
+      "license": "Verificar na fonte oficial.",
+      "status": "referência documental; não instalada nem testada"
+    },
+    {
+      "id": "KR-0065",
+      "title": "Context7",
+      "url": "https://github.com/upstash/context7",
+      "type": "MCP, plugin ou documentação para pesquisa",
+      "when": "Documentação de bibliotecas para agentes",
+      "avoid": "Avaliar autenticidade, licença, manutenção, permissões, custo e compatibilidade antes de instalar.",
+      "license": "Verificar na fonte oficial.",
+      "status": "referência documental; não instalada nem testada"
+    },
+    {
+      "id": "KR-0066",
+      "title": "Sequential Thinking MCP",
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+      "type": "MCP, plugin ou documentação para pesquisa",
+      "when": "Exemplo de servidor de raciocínio estruturado",
+      "avoid": "Avaliar autenticidade, licença, manutenção, permissões, custo e compatibilidade antes de instalar.",
+      "license": "Verificar na fonte oficial.",
+      "status": "referência documental; não instalada nem testada"
+    },
+    {
+      "id": "KR-0067",
+      "title": "OpenAI Skills and Plugins",
+      "url": "https://developers.openai.com/plugins/concepts/skills",
+      "type": "MCP, plugin ou documentação para pesquisa",
+      "when": "Diferenças entre skills, MCP e plugins",
+      "avoid": "Avaliar autenticidade, licença, manutenção, permissões, custo e compatibilidade antes de instalar.",
+      "license": "Verificar na fonte oficial.",
+      "status": "referência documental; não instalada nem testada"
+    },
+    {
+      "id": "KR-0068",
+      "title": "OpenAI Codex Best Practices",
+      "url": "https://learn.chatgpt.com/guides/best-practices",
+      "type": "MCP, plugin ou documentação para pesquisa",
+      "when": "Prompts, MCPs e skills",
+      "avoid": "Avaliar autenticidade, licença, manutenção, permissões, custo e compatibilidade antes de instalar.",
+      "license": "Verificar na fonte oficial.",
+      "status": "referência documental; não instalada nem testada"
+    },
+    {
+      "id": "KR-0069",
+      "title": "Anthropic Prompt Engineering",
+      "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+      "type": "MCP, plugin ou documentação para pesquisa",
+      "when": "Boas práticas de prompts para Claude",
+      "avoid": "Avaliar autenticidade, licença, manutenção, permissões, custo e compatibilidade antes de instalar.",
+      "license": "Verificar na fonte oficial.",
+      "status": "referência documental; não instalada nem testada"
+    },
+    {
+      "id": "KR-0070",
+      "title": "OpenAI Prompt Engineering",
+      "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+      "type": "MCP, plugin ou documentação para pesquisa",
+      "when": "Guia de prompting OpenAI",
+      "avoid": "Avaliar autenticidade, licença, manutenção, permissões, custo e compatibilidade antes de instalar.",
+      "license": "Verificar na fonte oficial.",
+      "status": "referência documental; não instalada nem testada"
     }
   ]
 }
