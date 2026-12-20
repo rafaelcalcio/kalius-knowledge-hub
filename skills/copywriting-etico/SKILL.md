@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Processo de copywriting responsável
+1. Identifique público, problema, proposta de valor e evidências disponíveis.
+2. Separe benefícios comprovados de hipóteses e promessas não demonstradas.
+3. Estruture título claro, contexto, benefício, prova, limitações e chamada para ação proporcional.
+4. Produza variantes sem clickbait enganoso, falsa escassez, depoimentos inventados ou manipulação.
+5. Teste compreensão e acessibilidade antes de medir CTR/conversão.
+6. Revise conformidade com políticas da plataforma, direitos autorais e privacidade.
+
+**Aceitação:** cada alegação objetiva é sustentada por fonte verificável.
