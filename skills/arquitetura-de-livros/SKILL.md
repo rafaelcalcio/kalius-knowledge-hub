@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Planejamento especializado de livros
+1. Defina premissa, conflito, promessa ao leitor, tema e arco de transformação.
+2. Mantenha bíblia separando fatos canônicos, hipóteses e mudanças propostas.
+3. Planeje macroestrutura por atos/arcos e microestrutura por cena: desejo, obstáculo, decisão, consequência.
+4. Registre cronologia, geografia, regras de mundo, inventário e conhecimento de cada personagem por capítulo.
+5. Teste causalidade: cada virada decorre de decisões ou fatos previamente estabelecidos, não de conveniência.
+6. Antes de escrever, verifique continuidade com capítulos integrais, não apenas resumos.
+
+**Exemplo:** um investigador não deve perguntar a um colega algo que seu cargo já obriga a saber, salvo se estiver testando ou confirmando uma alteração.
