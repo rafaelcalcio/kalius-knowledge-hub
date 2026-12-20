@@ -19,3 +19,8 @@ IDs são permanentes; alterações compatíveis não criam um novo ID. A tabela 
 | KS-0013 | Agentes | [planejamento-de-contexto](../skills/planejamento-de-contexto/SKILL.md) | Prepare um contexto mínimo e verificável para uma passagem de bastão entre sessões. |
 
 [Referências externas](referencias.md) · [Trilhas](../docs/trilhas.md)
+
+
+## Novas categorias e consulta completa
+
+Veja [navegação por área](areas.md) para as 21 skills e [repositórios externos](repositorios.md) para as 21 referências. O índice JSON é a fonte canônica.
