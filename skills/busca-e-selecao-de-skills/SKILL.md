@@ -1,6 +1,6 @@
 ---
 name: busca-e-selecao-de-skills
-description: "Pesquisar e selecionar skills de forma verificável e econômica. Use quando quando o agente precisa encontrar uma capacidade externa."
+description: "Pesquisar e selecionar skills de forma verificável e econômica. Use quando o agente precisa encontrar uma capacidade externa."
 metadata:
   id: KS-0021
   version: "1.0.0"
