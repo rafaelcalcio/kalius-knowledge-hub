@@ -1,6 +1,6 @@
 ---
 name: autoavaliacao-criteriosa
-description: "Avaliar a própria entrega sem inflar notas. Use quando quando a tarefa requer qualidade mensurável, revisão e correção."
+description: "Avaliar a própria entrega sem inflar notas. Use quando a tarefa requer qualidade mensurável, revisão e correção."
 metadata:
   id: KS-0014
   version: "1.0.0"
