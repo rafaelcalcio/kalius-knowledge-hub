@@ -18,13 +18,13 @@
 - **KR-0014** [LangGraph](https://github.com/langchain-ai/langgraph) — Orquestração com estados. *Status:* referência candidata; não instalada; sem teste local
 - **KR-0015** [DSPy](https://github.com/stanfordnlp/dspy) — Otimização e avaliação de programas LM. *Status:* referência candidata; não instalada; sem teste local
 - **KR-0016** [GitHub Awesome Copilot](https://github.com/github/awesome-copilot) — Exemplos de instruções e skills. *Status:* referência candidata; não instalada; sem teste local
-- **KR-0017** [Agent Skills specification](https://agentskills.io/specification) — Especificação aberta. *Status:* referência candidata; não instalada; sem teste local
+- **KR-0017** [Agent Skills specification](https://github.com/agentskills/agentskills) — Especificação aberta. *Status:* referência candidata; não instalada; sem teste local
 - **KR-0018** [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) — Análise de segurança de skills. *Status:* referência candidata; não instalada; sem teste local
 - **KR-0019** [K-Dense Scientific Skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Pesquisa e ciência. *Status:* referência candidata; não instalada; sem teste local
 - **KR-0020** [Awesome Agent Skills](https://github.com/alfarius42/awesome-agent-skills) — Diretório comunitário, não auditado. *Status:* referência candidata; não instalada; sem teste local
 - **KR-0021** [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) — Boas práticas de frontend e web. *Status:* referência candidata; não instalada; sem teste local
 - **KR-0022** [Godot demo projects](https://github.com/godotengine/godot-demo-projects) — Jogos. *Status:* candidata documental; não instalada nem testada
-- **KR-0023** [Godot docs](https://docs.godotengine.org/) — Jogos. *Status:* candidata documental; não instalada nem testada
+- **KR-0023** [Godot docs](https://docs.godotengine.org/en/stable/) — Jogos. *Status:* candidata documental; não instalada nem testada
 - **KR-0024** [Ink](https://github.com/inkle/ink) — Livros e narrativa interativa. *Status:* candidata documental; não instalada nem testada
 - **KR-0025** [Twine](https://twinery.org/) — Narrativa interativa. *Status:* candidata documental; não instalada nem testada
 - **KR-0026** [MDN](https://developer.mozilla.org/) — Sites. *Status:* candidata documental; não instalada nem testada
