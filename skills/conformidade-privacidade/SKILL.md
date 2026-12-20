@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Procedimento especializado
+1. Mapeie dados, finalidade, origem e destinatários.
+2. Registre base legal pertinente, minimização, retenção e descarte.
+3. Avalie contratos, operadores, transferências e direitos dos titulares.
+4. Revise acesso, criptografia, incidentes e resposta a solicitações.
+5. Teste exclusão e exportação em ambiente autorizado.
+6. Documente lacunas, responsáveis e fontes normativas atualizadas.
+
+**Aceitação:** cada categoria de dado tem finalidade, responsável e retenção justificadas.
