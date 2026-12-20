@@ -40,3 +40,13 @@ Use um caso fictício; descreva a entrada, uma falha provável, a correção e c
 
 ## Fontes e limites
 Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e licenças no site oficial. O guia é original e não incorpora código externo. Em temas jurídicos, não substitui aconselhamento profissional individualizado.
+
+## Procedimento especializado
+1. Delimite pergunta, período, região e critérios de evidência.
+2. Busque fontes primárias e registre autor, data, versão e escopo.
+3. Use comunidades e vídeos para levantar hipóteses, não para provar especificações.
+4. Compare divergências e busque explicações temporais ou metodológicas.
+5. Separe fatos, indícios e hipóteses com incerteza explícita.
+6. Cite fontes junto às alegações e registre consultas inconclusivas.
+
+**Aceitação:** conclusões críticas são rastreáveis e não ocultam lacunas.
