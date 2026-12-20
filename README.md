@@ -4,6 +4,8 @@
 
 **Link para compartilhar:** https://github.com/rafaelcalcio/kalius-knowledge-hub
 
+**Para quem recebeu este link:** comece em [Primeiros passos](docs/primeiros-passos.md). Você não precisa saber programar, instalar nada ou criar uma conta adicional para ler os guias públicos.
+
 > **Comece aqui.** Não é uma IA nova, nem um instalador universal. Este projeto reúne **39 skills originais** (instruções reutilizáveis) e **70 referências externas** (repositórios, documentação e ferramentas). Uma referência não é uma ferramenta instalada ou auditada. A compatibilidade depende do aplicativo e da versão.
 
 ## Entenda em 30 segundos
@@ -64,6 +66,10 @@ Use a busca do GitHub para procurar um assunto (ex.: `Godot`, `prompt`, `vendas`
 | **Aprovado para produção** | Compatibilidade, segurança e manutenção verificadas no ambiente-alvo |
 
 **[Critérios para atingir 10/10](docs/criterios-de-qualidade.md)** definem evidências, pesos e pendências. **Não existe nota 10/10 garantida por quantidade de arquivos.** A [auditoria](docs/auditoria-2026-12-20.md) e o [validador](scripts/validate_catalog.py) documentam controles e limitações. GitHub Actions pode executar validações quando habilitado; publicação de um workflow não prova que ele rodou.
+
+## Compartilhe com segurança
+
+O repositório está organizado para **consulta pública**. [Leia como compartilhar, o que é permitido e o estado das licenças](docs/compartilhamento-e-licencas.md). **Ainda não há licença explícita para redistribuir os textos originais**: enviar o link é diferente de copiar e republicar o conteúdo. Os projetos de terceiros mantêm suas próprias licenças.
 
 ## Como contribuir e compartilhar
 
