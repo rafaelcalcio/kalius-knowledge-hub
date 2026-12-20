@@ -9,9 +9,11 @@ Biblioteca de skills para pessoas e agentes de IA. Cada guia explica **quando us
 - [Skills organizadas por área](catalog/areas.md) — planejamento, autoavaliação, aprendizado, agentes, pesquisa, jogos, arte e qualidade.
 - [Repositórios e fontes para aprender](catalog/repositorios.md) — diretório de links externos com limites e procedimento de avaliação.
 - [Roteiro de aprendizado e prompt para IA](docs/roteiro-de-aprendizado.md).
-- [Catálogo completo em JSON](catalog/index.json): 36 skills e 58 referências catalogadas em 20/12/2026.
+- [Catálogo completo em JSON](catalog/index.json): 39 skills e 70 referências catalogadas em 20/12/2026.
 
 **Roteamento inteligente:** [KS-0022 — Roteador de Skills](skills/roteador-de-skills/SKILL.md) define como escolher a skill certa, quando não usar skills e como validar a escolha.
+
+**Novidades:** [Pesquisa de recursos](skills/descoberta-de-recursos-para-projetos/SKILL.md) · [Engenharia de prompts](skills/engenharia-de-prompts/SKILL.md) · [Seleção de MCPs e plugins](skills/selecao-segura-de-mcps-e-plugins/SKILL.md).
 
 ## Por onde começar
 
