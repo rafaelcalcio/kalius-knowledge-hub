@@ -50,3 +50,13 @@ Consulte `catalog/index.json` e `catalog/repositorios.md`; valide versões e lic
 6. Revise conformidade com políticas da plataforma, direitos autorais e privacidade.
 
 **Aceitação:** cada alegação objetiva é sustentada por fonte verificável.
+
+## Procedimento especializado
+1. Identifique público, problema e proposta de valor.
+2. Separe benefícios demonstrados de promessas não verificadas.
+3. Escreva título, contexto, evidência, limitações e chamada para ação.
+4. Remova falsa escassez, depoimentos inventados e manipulação.
+5. Teste compreensão, acessibilidade e conformidade com a plataforma.
+6. Meça conversão sem ignorar reclamações e retenção.
+
+**Aceitação:** alegações objetivas têm fonte; não há promessas fabricadas.
