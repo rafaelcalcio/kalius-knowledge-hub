@@ -901,6 +901,29 @@
       "compatibility": "Markdown; instalação depende de host e versão.",
       "license": "Texto original; integrações externas com licenças próprias.",
       "conflicts": "Não ampliar permissões, instalar ou executar código de terceiros automaticamente."
+    },
+    {
+      "id": "KS-0040",
+      "slug": "kalius-token-efficiency",
+      "area": "Agentes",
+      "version": "1.0.0",
+      "description": "Otimizar contexto e uso de tokens sem perder segurança, testes e evidências.",
+      "path": "skills/kalius-token-efficiency/SKILL.md",
+      "when": "Sessões longas, saídas extensas, múltiplos arquivos e handoffs.",
+      "avoid": "Tarefas triviais e situações em que economia reduziria validação necessária.",
+      "requirements": "Objetivo, limites, fontes, testes e métricas disponíveis.",
+      "example": "Comparar duas execuções equivalentes medindo chamadas, tempo e defeitos, sem inventar economia de tokens.",
+      "common_error": "Prometer percentuais de economia sem medição ou reduzir testes obrigatórios.",
+      "fix": "Carregar apenas referências pertinentes, preservar logs e validar resultados.",
+      "validation": "Nenhum requisito perdido; resultados e custos medidos quando disponíveis.",
+      "references": [
+        "KR-0001"
+      ],
+      "verification": "Revisão documental; execução depende do ambiente e de métricas expostas.",
+      "reviewed_at": "2026-12-22",
+      "compatibility": "Codex e outros agentes com suporte a instruções Markdown; carregamento automático depende do cliente.",
+      "license": "Conteúdo original; licença de redistribuição do repositório ainda não definida.",
+      "conflicts": "Não substituir AGENTS.md, política de testes ou regras de segurança; evitar duplicar roteadores."
     }
   ],
   "references": [
