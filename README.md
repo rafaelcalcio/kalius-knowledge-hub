@@ -76,3 +76,7 @@ O repositório está organizado para **consulta pública**. [Leia como compartil
 Leia [CONTRIBUTING.md](CONTRIBUTING.md) antes de propor mudanças. Não publique senhas, tokens, dados pessoais, código privado ou material de terceiros sem licença compatível. Os textos originais são distintos das referências externas: **um link não concede direitos de redistribuição**.
 
 [English quickstart](docs/quickstart-en.md) · [Privacidade](docs/privacidade.md) · [Histórico](CHANGELOG.md) · [Referências](catalog/referencias.md)
+
+## Nova skill: eficiência de tokens
+
+- [KS-0040 Kalius Token Efficiency](skills/kalius-token-efficiency/SKILL.md): recuperação seletiva, controle de logs, compactação segura, testes proporcionais e medição de resultados. Não aumenta cotas do provedor; complementa as skills existentes.
