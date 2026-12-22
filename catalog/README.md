@@ -1,6 +1,6 @@
 # Catálogo de skills
 
-**Fonte canônica:** [catalog/index.json](index.json). **Total atual:** 39 skills. IDs são estáveis; guias e compatibilidade podem mudar. **Status:** publicação não equivale a execução validada.
+**Fonte canônica:** [catalog/index.json](index.json). **Total atual:** 40 skills. IDs são estáveis; guias e compatibilidade podem mudar. **Status:** publicação não equivale a execução validada.
 
 | ID | Área | Skill | Quando usar |
 | --- | --- | --- | --- |
@@ -55,3 +55,5 @@ Leia [AGENTS.md](../AGENTS.md), selecione pelo objetivo e carregue apenas o SKIL
 ## Referências
 
 [Repositórios e MCPs](repositorios.md) · [Catálogo JSON](index.json) · [Critérios de validação](../scripts/validate_catalog.py)
+
+| KS-0040 | Agentes | [kalius-token-efficiency](../skills/kalius-token-efficiency/SKILL.md) | Sessões longas, saídas extensas e handoffs, com métricas e testes preservados. |
