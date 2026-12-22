@@ -23,7 +23,7 @@ def validate(path):
             errors.append(f"case {i} is not an object")
             continue
         ident = case.get("id")
-        if not isinstance(ident, str) or not re.fullmatch(r"KB-\\d{3}", ident):
+        if not isinstance(ident, str) or not re.fullmatch(r"KB-\d{3}", ident):
             errors.append(f"case {i}: invalid id")
         elif ident in ids:
             errors.append(f"case {i}: duplicate id")
