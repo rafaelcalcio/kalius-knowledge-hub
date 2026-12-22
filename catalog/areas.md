@@ -4,6 +4,8 @@ Fonte canônica: [índice JSON](index.json). [Roteador KS-0022](../skills/rotead
 
 ## Agentes
 
+- **KS-0040** [kalius-token-efficiency](../skills/kalius-token-efficiency/SKILL.md) — Otimizar contexto, saídas e testes sem perder evidências.
+
 - **KS-0006** [orquestracao-de-agentes](../skills/orquestracao-de-agentes/SKILL.md) — Escolhe quando delegar tarefas pequenas e como comparar qualidade, tempo e custo de execução.
 - **KS-0013** [planejamento-de-contexto](../skills/planejamento-de-contexto/SKILL.md) — Prepare um contexto mínimo e verificável para uma passagem de bastão entre sessões.
 - **KS-0016** [orquestrador-principal](../skills/orquestrador-principal/SKILL.md) — Coordenar auxiliares mantendo uma única fonte de verdade
