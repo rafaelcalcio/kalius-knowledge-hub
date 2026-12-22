@@ -6,7 +6,7 @@
 
 **Para quem recebeu este link:** comece em [Primeiros passos](docs/primeiros-passos.md). Você não precisa saber programar, instalar nada ou criar uma conta adicional para ler os guias públicos.
 
-> **Comece aqui.** Não é uma IA nova, nem um instalador universal. Este projeto reúne **39 skills originais** (instruções reutilizáveis) e **70 referências externas** (repositórios, documentação e ferramentas). Uma referência não é uma ferramenta instalada ou auditada. A compatibilidade depende do aplicativo e da versão.
+> **Comece aqui.** Não é uma IA nova, nem um instalador universal. Este projeto reúne **40 skills originais** (instruções reutilizáveis) e **70 referências externas** (repositórios, documentação e ferramentas). Uma referência não é uma ferramenta instalada ou auditada. A compatibilidade depende do aplicativo e da versão.
 
 ## Entenda em 30 segundos
 
@@ -50,7 +50,7 @@
 - **Por tipo:** [MCPs](ferramentas/mcps.md) · [plugins/conectores](ferramentas/plugins.md) · [método de pesquisa](ferramentas/metodo-de-pesquisa.md).
 - **Para aprender progressivamente:** [trilhas](docs/trilhas.md) e [roteiro de aprendizado](docs/roteiro-de-aprendizado.md).
 
-Use a busca do GitHub para procurar um assunto (ex.: `Godot`, `prompt`, `vendas`, `MCP`). Os IDs **KS-0001…KS-0039** identificam skills e **KR-0001…KR-0070** identificam referências.
+Use a busca do GitHub para procurar um assunto (ex.: `Godot`, `prompt`, `vendas`, `MCP`). Os IDs **KS-0001…KS-0040** identificam skills e **KR-0001…KR-0070** identificam referências.
 
 ## Copie este prompt para sua IA
 
