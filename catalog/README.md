@@ -44,6 +44,8 @@
 | KS-0038 | Aprendizado | [engenharia-de-prompts](../skills/engenharia-de-prompts/SKILL.md) | Quando instruções vagas geram ambiguidade, erros ou saídas inconsistentes. |
 | KS-0039 | Curadoria | [selecao-segura-de-mcps-e-plugins](../skills/selecao-segura-de-mcps-e-plugins/SKILL.md) | Quando o agente precisa de dados ou ações externas e integração é justificada. |
 
+| KS-0040 | Agentes | [kalius-token-efficiency](../skills/kalius-token-efficiency/SKILL.md) | Sessões longas, saídas extensas e handoffs, com métricas e testes preservados. |
+
 ## Para pessoas
 
 Comece por [Primeiros passos](../docs/primeiros-passos.md). Depois consulte a [navegação por áreas](areas.md) ou [as ferramentas](../ferramentas/README.md).
@@ -55,5 +57,3 @@ Leia [AGENTS.md](../AGENTS.md), selecione pelo objetivo e carregue apenas o SKIL
 ## Referências
 
 [Repositórios e MCPs](repositorios.md) · [Catálogo JSON](index.json) · [Critérios de validação](../scripts/validate_catalog.py)
-
-| KS-0040 | Agentes | [kalius-token-efficiency](../skills/kalius-token-efficiency/SKILL.md) | Sessões longas, saídas extensas e handoffs, com métricas e testes preservados. |
