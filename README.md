@@ -8,6 +8,10 @@
 
 > **Comece aqui.** Não é uma IA nova, nem um instalador universal. Este projeto reúne **40 skills originais** (instruções reutilizáveis) e **70 referências externas** (repositórios, documentação e ferramentas). Uma referência não é uma ferramenta instalada ou auditada. A compatibilidade depende do aplicativo e da versão.
 
+## Kalius AI Operating System
+
+O [protocolo operacional Kalius](docs/KALIUS_OS.md) organiza contexto, seleção de skills, ferramentas, execução, testes e memória. O [benchmark reproduzível](benchmarks/README.md) fornece casos de avaliação; não representa melhoria medida do modelo.
+
 ## Entenda em 30 segundos
 
 | Termo | O que significa | Quando usar |
