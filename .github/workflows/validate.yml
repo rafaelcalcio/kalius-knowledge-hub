@@ -18,3 +18,5 @@ jobs:
           python-version: '3.11'
       - run: python scripts/validate_catalog.py
       - run: python scripts/validate_links.py
+      - run: python scripts/validate_benchmarks.py
+      - run: python -m unittest discover -s tests -p 'test_*.py' -v
