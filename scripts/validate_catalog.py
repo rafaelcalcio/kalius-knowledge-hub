@@ -26,7 +26,10 @@ if not isinstance(skills, list) or not isinstance(refs, list):
 ids = [s.get("id") for s in skills]
 ref_ids = [r.get("id") for r in refs]
 check(len(ids) == len(set(ids)), "IDs de skills duplicados")
+slugs = [s.get("slug") for s in skills]
+check(len(slugs) == len(set(slugs)), "Slugs de skills duplicados")
 check(len(ref_ids) == len(set(ref_ids)), "IDs de referências duplicados")
+check(len(skills) == len(list((ROOT / "skills").glob("*/SKILL.md"))), "Total de skills divergente dos arquivos")
 check(all(isinstance(x, str) and re.fullmatch(r"KS-\d{4}", x) for x in ids), "ID de skill inválido")
 check(all(isinstance(x, str) and re.fullmatch(r"KR-\d{4}", x) for x in ref_ids), "ID de referência inválido")
 
