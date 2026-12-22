@@ -24,6 +24,6 @@ Para estudar e indicar a biblioteca, use o link. Para redistribuir ou incorporar
 > Reuni uma biblioteca pública com skills, guias de prompts, MCPs, plugins e referências para aprender a trabalhar melhor com IA. Tem um caminho para iniciantes e índices por assunto: https://github.com/rafaelcalcio/kalius-knowledge-hub. As ferramentas externas são referências para estudo, não instalações prontas.
 
 ## Transparência
-- Conteúdo: 39 skills originais, 70 referências catalogadas.
+- Conteúdo: 40 skills originais, 70 referências catalogadas.
 - Verificação documental e existência dos arquivos não equivale a testes de instalação.
 - Veja [critérios de qualidade](criterios-de-qualidade.md).
